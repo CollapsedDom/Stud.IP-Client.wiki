@@ -32,8 +32,12 @@ TODO
 ## 2.1 Anmeldung
 TODO
 
-## 2.2 Allgemeine Einstellungen
-TODO
+## 2.2 Einstellungen
+Im Reiter für die Einstellungen kann man folgende Anpassungen fornehmen:
+
+- **Allgemeine Einstellungen**: Einstellung des automatischen Starts bei Systemstart, automatische Suche nach Updates, Minimierter Start der Anwendung in der Taskleiste und die Sprache der Anwendung
+- **Benachrichtigungs Einstellungen**: Einstellung für das Benachrichtigungsfenster. Aktivierung von Pop-up Nachrichten, Anzeigedauer, maximale Anzahl und Erscheinungsort.
+- **Account Einstellungen**: Möglichkeit zum Löschen aller bisherigen Einstellungen.
 
 ## 2.3 Plugins
 TODO
