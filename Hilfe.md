@@ -6,19 +6,25 @@
 3. [FAQ](#3-faq)   
 
 # 1. Installationshinweis
-Für die Installation des Stud.IP Clients werden für manche Systeme Installer angeboten. Diese werden im Folgendem aufgeführt. Bei einem Fehlerfall kann immer noch zu [manuellen Installation](#manuelle-installation) zurückgegriffen werden.
+Für die Installation des Stud.IP Clients werden für die gängisten Betriebssysteme Installer angeboten. Diese werden im folgenden Abschnitt genauer erläutert. Der StudIP Client kann auch [manuell](#manuelle-installation) installiert werden.
 
 ### Windows
-Der StudIP Client Installer unterstützt Windows 7 oder neuer.
+Der StudIP Client Installer unterstützt Windows 7 oder neuer. Zur Installation einfach die [neuste Version](http://studip-client.danner-web.de/dispatcher.php?site=download#) des Clients herunterladen und starten.
 
 ### Linux
-In Arbeit
+Für Linux Betriebssystem bieten wir ein einfaches install script an. Dazu einfach die [neuste Version](http://studip-client.danner-web.de/dispatcher.php?site=download#) des Clients herunterladen und das Shell script `install.sh` aufrufen.
 
 ### Mac OS
 In Arbeit
 
 ### Manuelle Installation
-TODO
+Die neuste Version des StudIP Clients ohne Installer finden Sie [hier](http://studip-client.danner-web.de/dispatcher.php?site=download#).
+
+Nach dem Download muss das Archiv in den gewünschten Speicherort entpackt werden. Im Zielverzeichnis befinden sich nun folgende Dateien und Ordner.
+
+TODO Bild Datein und Ordner
+
+Mit dem Konsolenbefehl `java -jar updater.jar` wird der StudIP Client gestartet.
 
 # 2. Benutzerhandbuch
 TODO
