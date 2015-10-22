@@ -29,24 +29,34 @@ Mit dem Konsolenbefehl `java -jar updater.jar` wird der StudIP Client gestartet.
 # 2. Benutzerhandbuch
 TODO
 
-## 2.1 Anmeldung
+## 2.1 Plugins
+Im Reiter Plugins kann man Client Plugins aktivieren/deaktivieren, Einstellungen eines Plugins bearbeiten, neue Plugins hinzufügen oder löschen. Außerdem hat man die Möglichkeit alle Plugins vorübergehen zu stoppen, wenn man z.B. via Hotspot Internet Zugang hat.
+
+Plugins, die mit 'verifiziert' gekennzeichnet sind, sind Teil des StudIP Clients.
+
+### Aktivierung von Plugins
+Bei der Aktivierung eines Plugins wird zuerst ein Auswahlfenster mit allen zulässigen Universitäten/StudIP Servern angezeigt. 
+
+Wählt man den entsprechenden StudIP Server aus, öffnet sich der Browser des Betriebssystems und zeigt die Login Seite des StudIP Servers an. Nach dem Anmelden wird man auf eine Bestätigungsseite weitergeleitet. War man bereits angemeldet, wird diese Seite direkt angezeigt. Mit dem Drücken auf den Knopf bestätigen, erlaubt man dem StudIP Client die nötigen Informationen vom StudIP Server zu holen. (An dieser Stelle wird beim StudIP Client kein Passwort des User gespeichert, sondern ein speziell generiertes Zugangstoken.)
+
+Zurück in der Anwendung kann man mit Klick auf 'OK' die Aktivierung abschließen.
+
+TODO Screenshots
+
+### Das Ankündigungens Plugin
+TODO
+
+### Das Dokumenten Downloader Plugin
 TODO
 
 ## 2.2 Einstellungen
+TODO Screenshots
+
 Im Reiter für die Einstellungen kann man folgende Anpassungen fornehmen:
 
 - **Allgemeine Einstellungen**: Einstellung des automatischen Starts bei Systemstart, automatische Suche nach Updates, Minimierter Start der Anwendung in der Taskleiste und die Sprache der Anwendung
 - **Benachrichtigungs Einstellungen**: Einstellung für das Benachrichtigungsfenster. Aktivierung von Pop-up Nachrichten, Anzeigedauer, maximale Anzahl und Erscheinungsort.
 - **Account Einstellungen**: Möglichkeit zum Löschen aller bisherigen Einstellungen.
-
-## 2.3 Plugins
-TODO
-
-### Ankündigungen
-TODO
-
-### Dokumenten Downloader
-TODO
 
 # 3. FAQ
 TODO
