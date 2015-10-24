@@ -1,0 +1,6 @@
+1. [Installationshinweise](#1-installationshinweis)   
+2. [Benutzerhandbuch](#2-benutzerhandbuch)   
+2.1 [Anmeldung](#21-anmeldung)   
+2.2 [Allgemeine Einstellungen](#22-allgemeine-einstellungen)   
+2.3 [Plugins](#23-plugins)   
+3. [FAQ](#3-faq)   
