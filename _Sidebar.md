@@ -1,4 +1,4 @@
-1. [Installationshinweise](#1-installationshinweis)   
+1. [Installationshinweise](https://github.com/CollapsedDom/Stud.IP-Client/wiki/Hilfe#1-installationshinweis)   
 2. [Benutzerhandbuch](#2-benutzerhandbuch)   
 2.1 [Plugins](#21-plugins)   
 2.2 [Einstellungen](#22-einstellungen)   
