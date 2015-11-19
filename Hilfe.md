@@ -64,13 +64,13 @@ Im Reiter für die Einstellungen kann man folgende Anpassungen fornehmen:
 [[images/settings.png]]
 1: Button zum Aktivieren des Automatischen Start beim Systemstart  
 2: Button zum Aktivieren des Autoupdates   
-3: Button um das Programm minimiert starten zu lassen
-4: Einstellung der Sprache
+3: Button um das Programm minimiert starten zu lassen  
+4: Einstellung der Sprache  
 5: Button zum Deaktivieren der Benachrichtungs Popups  
 6: Einstellung der Benachrichtigungsdauer  
 7: Einstellung der maximalen Anzahl der Benachrichtungs Popups  
 8: Einstellung der Benachrichtigungsausrichtung (oben, unten)  
-9: Button zum löschen der zentralen Zugangsdaten, alle verifizierten Plugins werden daraufhin deaktiviert
+9: Button zum löschen der zentralen Zugangsdaten, alle verifizierten Plugins werden daraufhin deaktiviert  
 
 # 3. FAQ
 TODO
