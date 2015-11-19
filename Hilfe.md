@@ -60,7 +60,8 @@ Im Reiter für die Einstellungen kann man folgende Anpassungen fornehmen:
 - **Allgemeine Einstellungen**: Einstellung des automatischen Starts bei Systemstart (1), automatische Suche nach Updates (2), Minimierter Start der Anwendung in der Taskleiste (3) und die Sprache der Anwendung (4)
 - **Benachrichtigungs Einstellungen**: Einstellung für das Benachrichtigungsfenster. Aktivierung von Pop-up Nachrichten (5), Anzeigedauer (6), maximale Anzahl (7) und Erscheinungsort (8).
 - **Account Einstellungen**: Möglichkeit zum Löschen der zentralen Zugangsdaten (9).
-![](https://raw.githubusercontent.com/wiki/CollapsedDom/Stud.IP-Client/images/overview.png)
+
+[[images/settings.png]]
 1: Button zum Aktivieren des Automatischen Start beim Systemstart  
 2: Button zum Aktivieren des Autoupdates   
 3: Button um das Programm minimiert starten zu lassen
