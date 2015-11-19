@@ -34,7 +34,7 @@ Im Reiter Plugins kann man Client Plugins aktivieren/deaktivieren (5), Einstellu
 1: Button zum Pausieren aller Plugins  
 2: Button zum Hinzufügen neuer Plugins  
 3: markiertes Plugin (grau hinterlegt)  
-4: weitere Plugin  
+4: weiteres Plugin  
 5: Button zum Aktivieren eines Plugins  
 6: Button zum Öffnen des Einstellungsfensters zum markierten Plugin  
 7: Button zum löschen des markierten Plugins  
