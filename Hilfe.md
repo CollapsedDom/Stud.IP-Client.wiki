@@ -48,14 +48,14 @@ Zurück in der Anwendung kann man mit Klick auf 'Weiter' die Aktivierung abschli
 
 Diese Aktivierungsschritte fallen bei allen nicht verifizierten Plugins an. Wurde bereits ein verifiziertes Plugins aktiviert, so lassen sich alle weiteren verifizierten Plugins mit den selben Zugangsdaten nutzen und werden sofort aktiviert.
 
-### Das Ankündigungens Plugin
+### Das Ankündigungen Plugin
 Diese Plugin informiert über alle ungelesenen Ankündigungen in den eingestellten Bereichen.
 
 ### Das Dokumenten Downloader Plugin
 TODO
 
 ## 2.2 Einstellungen
-Im Reiter für die Einstellungen kann man folgende Anpassungen fornehmen:
+Im Reiter für die Einstellungen kann man folgende Anpassungen vornehmen:
 
 - **Allgemeine Einstellungen**: Einstellung des automatischen Starts bei Systemstart (1), automatische Suche nach Updates (2), Minimierter Start der Anwendung in der Taskleiste (3) und die Sprache der Anwendung (4)
 - **Benachrichtigungs Einstellungen**: Einstellung für das Benachrichtigungsfenster. Aktivierung von Pop-up Nachrichten (5), Anzeigedauer (6), maximale Anzahl (7) und Erscheinungsort (8).
